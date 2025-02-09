@@ -440,4 +440,4 @@ while 1:
         root.attributes("-fullscreen", True)
         app = Login(root)
         root.bind("<Escape>", app.stp_full)
-        root.mainloop()
+        root.mainloop() 
